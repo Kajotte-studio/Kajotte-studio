@@ -57,7 +57,7 @@ The project is committed to enhancing the digital space by providing educational
 
 ### Documentation
 * **Technical documentation:** [kajotte-studio.com/docs](https://kajotte-studio.com/docs)
-* **Full documentation:** [Technical & Legal Ecosystem](https://kajotte-studio.com/docs0_en.html)
+* **Full list:** [Documentation](https://kajotte-studio.com/docs_list_en.html)
 
 ---
 
